@@ -54,8 +54,7 @@ public class GenerateJooq {
                             .withGeneratedAnnotationDate(false))
                     .withTarget(
                         new Target()
-                            .withPackageName(
-                                "com.jacekrus.fitappx." + module + ".internal.generated")
+                            .withPackageName("com.fitappx." + module + ".internal.generated")
                             .withDirectory("src/generated/jooq"))));
   }
 }

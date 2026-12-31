@@ -5,7 +5,7 @@ plugins {
     id("org.springframework.boot") version "4.2.0"
     id("com.diffplug.spotless") version "7.2.1"
 }
-group = "com.jacekrus"
+group = "com.fitappx"
 version = "0.1.0-SNAPSHOT"
 java { toolchain { languageVersion = JavaLanguageVersion.of(25) } }
 repositories { mavenCentral() }

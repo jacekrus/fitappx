@@ -1,3 +1,3 @@
 # module boundaries
 
-Nowy moduł umieść w bezpośrednim podpakiecie com.jacekrus.fitappx. Oznacz package-info.java adnotacją @ApplicationModule. Główny pakiet udostępnia kontrakt innym modułom. Adaptery, domenę i implementację serwisu umieszczaj pod internal. Pakiet configuration grupuje konfigurację procesu. Po dodaniu modułu sprawdź jego obecność i dozwolone zależności w ModuleBoundariesTest.
+Nowy moduł umieść w bezpośrednim podpakiecie com.fitappx. Oznacz package-info.java adnotacją @ApplicationModule. Główny pakiet udostępnia kontrakt innym modułom. Adaptery, domenę i implementację serwisu umieszczaj pod internal. Pakiet configuration grupuje konfigurację procesu. Po dodaniu modułu sprawdź jego obecność i dozwolone zależności w ModuleBoundariesTest.
