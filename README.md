@@ -1,4 +1,4 @@
-# Spring backend template
+# FitappX · Spring Boot
 
 Modularny monolit na Javie 25 i Spring Boot 4.2. Przykładowy moduł notes pokazuje REST, reguły dostępu, transakcje, migracje Flyway i typowane SQL w jOOQ.
 
