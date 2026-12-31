@@ -1,0 +1,12 @@
+server.address: 127.0.0.1
+server.port: ${SERVER_PORT:8080}
+spring:
+  config:
+    import: "optional:file:./.env[.properties]"
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://127.0.0.1:5432/fitappx}
+    username: ${DB_USER:fitappx}
+    password: ${DB_PASSWORD}
+springdoc:
+  api-docs.enabled: true
+  swagger-ui.enabled: true

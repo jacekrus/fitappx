@@ -1,0 +1,22 @@
+.gradle/
+build/
+.local/
+.env
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Local secrets and signing material
+.env*
+!.env.example
+*firebase-adminsdk*.json
+*serviceAccountKey*.json
+service-account*.json
+*.jks
+*.keystore
+*.p12
+*.p8
+*.pem
+*.key
